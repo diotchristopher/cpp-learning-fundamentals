@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BasicAlgebra", "BasicAlgebra\BasicAlgebra.vcxproj", "{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Debug|x64.ActiveCfg = Debug|x64
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Debug|x64.Build.0 = Debug|x64
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Debug|x86.ActiveCfg = Debug|Win32
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Debug|x86.Build.0 = Debug|Win32
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Release|x64.ActiveCfg = Release|x64
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Release|x64.Build.0 = Release|x64
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Release|x86.ActiveCfg = Release|Win32
+		{ABF979C5-D6E1-43C2-A314-FC1A525E5A38}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59966A26-2017-4B42-8F99-337B3D6BE38B}
+	EndGlobalSection
+EndGlobal
